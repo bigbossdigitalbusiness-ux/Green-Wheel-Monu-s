@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Green Wheel Monu's Logo">
+  <defs>
+    <linearGradient id="gwGrad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5A3"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="29" fill="#06231D" stroke="url(#gwGrad)" stroke-width="3.5"/>
+  <circle cx="32" cy="32" r="22" stroke="#10B981" stroke-width="1.5" stroke-dasharray="6 4" opacity="0.7"/>
+  <!-- Stylized electric bolt inside wheel -->
+  <path d="M35.5 13L21 34h10.5l-3 17L43 30H32.5l3-17z" fill="url(#gwGrad)"/>
+  <!-- Leaf accent on wheel rim -->
+  <path d="M47 16c2.5 4.5 1.5 9.5-2.5 12-1-4.5.2-8.5 2.5-12z" fill="#A7F3D0"/>
+</svg>
