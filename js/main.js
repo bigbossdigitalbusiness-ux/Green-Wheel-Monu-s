@@ -1,6 +1,7 @@
 document.addEventListener('DOMContentLoaded', () => {
   // 1. Hero 3-Image Slider (Auto-play, Arrows, Dots, Touch Swipe)
   const heroSlider = document.getElementById('heroSlider');
+  const heroSlidesTrack = document.getElementById('heroSlides');
   const slides = Array.from(document.querySelectorAll('.hero-slide'));
   const dots = Array.from(document.querySelectorAll('.slider-dot'));
   const prevBtn = document.getElementById('heroPrev');
@@ -11,6 +12,9 @@ document.addEventListener('DOMContentLoaded', () => {
   function goToSlide(index) {
     if (!slides.length) return;
     currentSlide = (index + slides.length) % slides.length;
+    if (heroSlidesTrack) {
+      heroSlidesTrack.style.transform = `translateX(-${currentSlide * 100}%)`;
+    }
     slides.forEach((slide, idx) => {
       slide.classList.toggle('active', idx === currentSlide);
     });
